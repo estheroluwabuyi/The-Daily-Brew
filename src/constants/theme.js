@@ -1,5 +1,6 @@
 export const Colors = {
-  light: {
+  // light: {
+  dark: {
     // Brand
     espresso: "#2B1D14",
     coffee: "#6F4E37",
@@ -30,7 +31,8 @@ export const Colors = {
     info: "#008FA3",
   },
 
-  dark: {
+  // dark: {
+  light: {
     // Brand
     espresso: "#F3E8DC",
     coffee: "#D9B48F",

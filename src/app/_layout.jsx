@@ -1,5 +1,6 @@
-import { Stack } from "expo-router";
 import { useFonts } from "expo-font";
+import { SafeAreaProvider } from "react-native-safe-area-context";
+import { ThemeProvider } from "../contexts/ThemeContext";
 
 import {
   PlayfairDisplay_600SemiBold,
@@ -12,6 +13,7 @@ import {
   DMSans_600SemiBold,
   DMSans_700Bold,
 } from "@expo-google-fonts/dm-sans";
+import TabLayout from "@/components/TabLayout";
 
 export default function RootLayout() {
   const [loaded, error] = useFonts({
@@ -23,9 +25,13 @@ export default function RootLayout() {
     DMSBold: DMSans_700Bold,
   });
 
-  if (!loaded && !error) {
-    return null;
-  }
+  if (!loaded && !error) return null;
 
-  return <Stack />;
+  return (
+    <SafeAreaProvider>
+      <ThemeProvider>
+        <TabLayout />
+      </ThemeProvider>
+    </SafeAreaProvider>
+  );
 }
