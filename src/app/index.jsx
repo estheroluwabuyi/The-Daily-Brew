@@ -1,14 +1,24 @@
 import "../../global.css";
-import { Text, View, StyleSheet } from "react-native";
+import { Text, View } from "react-native";
+import { useColorScheme } from "nativewind";
+import { Colors } from "../constants/theme";
 
-export default function Index() {
+export default function HomePage() {
+  const { colorScheme } = useColorScheme();
+  const theme = Colors[colorScheme ?? "light"];
+
   return (
-    <View className="bg-purple-400 p-5 flex-1  ">
-      <Text className="font-[PlayFairSemiBold] text-4xl">Our Specials</Text>
+    <View style={{ backgroundColor: theme.background }} className="flex-1 p-5">
+      <Text
+        style={{ color: theme.text, fontFamily: "PlayFairBold" }}
+        className="text-4xl"
+      >
+        Good Coffee. Better Vibes.
+      </Text>
 
-      <Text className="font-[DMSReg]">Freshly brewed, just for you.</Text>
-
-      <Text className="font-[DMSBold]">₦3,500</Text>
+      <Text style={{ color: theme.textSecondary }}>
+        Freshly brewed, just for you.
+      </Text>
     </View>
   );
 }

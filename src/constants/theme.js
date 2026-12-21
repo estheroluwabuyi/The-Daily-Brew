@@ -1,65 +1,63 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://unistyl.es/), etc.
- */
-
-import '@/global.css';
-
-import { Platform } from 'react-native';
-
 export const Colors = {
   light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
+    // Brand
+    espresso: "#2B1D14",
+    coffee: "#6F4E37",
+    caramel: "#A86F42",
+    latte: "#F1E6D8",
+
+    // Text
+    text: "#2B1D14",
+    textSecondary: "#6B5E52",
+    textMuted: "#8F7E6D",
+    textDisabled: "#C9B8A6",
+
+    // Backgrounds
+    background: "#FAF5EF",
+    backgroundElement: "#FFFFFF",
+    headerBackground: "#F1E6D8",
+    backgroundSelected: "#EAD9C4",
+
+    // UI
+    accent: "#6F4E37",
+    accentSecondary: "#D4A373",
+    border: "#E3D3BF",
+    separator: "#E6D8C6",
+
+    // Status
+    success: "#2E7D32",
+    error: "#D32F2F",
+    info: "#008FA3",
   },
+
   dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
-  },
-} as const;
+    // Brand
+    espresso: "#F3E8DC",
+    coffee: "#D9B48F",
+    caramel: "#C58A5B",
+    latte: "#3D2E24",
 
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
+    // Text
+    text: "#F3E8DC",
+    textSecondary: "#B9A493",
+    textMuted: "#A58E7B",
+    textDisabled: "#756455",
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: 'var(--font-display)',
-    serif: 'var(--font-serif)',
-    rounded: 'var(--font-rounded)',
-    mono: 'var(--font-mono)',
-  },
-});
+    // Backgrounds
+    background: "#1A120D",
+    backgroundElement: "#2D211A",
+    headerBackground: "#241A13",
+    backgroundSelected: "#3D2E24",
 
-export const Spacing = {
-  half: 2,
-  one: 4,
-  two: 8,
-  three: 16,
-  four: 24,
-  five: 32,
-  six: 64,
-} as const;
+    // UI
+    accent: "#D9B48F",
+    accentSecondary: "#C8A27C",
+    border: "#4A382C",
+    separator: "#4A382C",
 
-export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
-export const MaxContentWidth = 800;
+    // Status
+    success: "#81C784",
+    error: "#EF5350",
+    info: "#4DD0E1",
+  },
+};
