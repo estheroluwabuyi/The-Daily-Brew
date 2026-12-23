@@ -1,14 +1,12 @@
 import "../../global.css";
 
-import { Text, View } from "react-native";
+import { Text } from "react-native";
 import { StatusBar } from "expo-status-bar";
-import { useColorScheme } from "nativewind";
-import { Colors } from "../constants/theme";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { useTheme } from "../contexts/ThemeContext";
 
 export default function HomePage() {
-  const { colorScheme } = useColorScheme();
-  const theme = Colors[colorScheme ?? "light"];
+  const { theme, colorScheme } = useTheme();
 
   return (
     <SafeAreaView

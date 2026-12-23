@@ -1,19 +1,19 @@
 import { useFonts } from "expo-font";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { ThemeProvider } from "../contexts/ThemeContext";
+import AppStatusBar from "../components/layout/AppStatusBar";
+import TabLayout from "../components/layout/TabLayout";
 
 import {
   PlayfairDisplay_600SemiBold,
   PlayfairDisplay_700Bold,
 } from "@expo-google-fonts/playfair-display";
-
 import {
   DMSans_400Regular,
   DMSans_500Medium,
   DMSans_600SemiBold,
   DMSans_700Bold,
 } from "@expo-google-fonts/dm-sans";
-import TabLayout from "@/components/TabLayout";
 
 export default function RootLayout() {
   const [loaded, error] = useFonts({
@@ -30,6 +30,7 @@ export default function RootLayout() {
   return (
     <SafeAreaProvider>
       <ThemeProvider>
+        <AppStatusBar />
         <TabLayout />
       </ThemeProvider>
     </SafeAreaProvider>
