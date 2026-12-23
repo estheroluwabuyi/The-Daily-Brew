@@ -17,6 +17,7 @@ import {
   DMSans_700Bold,
 } from "@expo-google-fonts/dm-sans";
 import Navbar from "@/components/layout/Navbar";
+import { Stack } from "expo-router";
 
 export default function RootLayout() {
   const [loaded, error] = useFonts({
@@ -30,12 +31,26 @@ export default function RootLayout() {
 
   if (!loaded && !error) return null;
 
+  // return (
+  //   <SafeAreaProvider>
+  //     <ThemeProvider>
+  //       <Navbar />
+  //       <AppStatusBar />
+  //       <TabLayout />
+  //     </ThemeProvider>
+  //   </SafeAreaProvider>
+  // );
   return (
     <SafeAreaProvider>
       <ThemeProvider>
-        <Navbar />
         <AppStatusBar />
-        <TabLayout />
+        <Stack screenOptions={{ headerShown: false }}>
+          <Stack.Screen name="(tabs)" />
+          <Stack.Screen
+            name="cart"
+            options={{ headerShown: true, title: "Cart" }}
+          />
+        </Stack>
       </ThemeProvider>
     </SafeAreaProvider>
   );
