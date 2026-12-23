@@ -1,18 +1,12 @@
-import "../../global.css";
-
-import { Text } from "react-native";
-import { StatusBar } from "expo-status-bar";
+import { Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { useTheme } from "../contexts/ThemeContext";
 
 export default function HomePage() {
-  const { theme, colorScheme } = useTheme();
+  const { theme } = useTheme();
 
   return (
-    <SafeAreaView
-      style={{ backgroundColor: theme.background }}
-      className="flex-1 p-5"
-    >
+    <View style={{ backgroundColor: theme.background }} className="flex-1 p-5">
       <Text
         style={{ color: theme.text, fontFamily: "PlayFairBold" }}
         className="text-4xl"
@@ -23,9 +17,7 @@ export default function HomePage() {
       <Text style={{ color: theme.textSecondary }}>
         Freshly brewed, just for you.
       </Text>
-
-      <StatusBar style={colorScheme === "dark" ? "light" : "dark"} />
-    </SafeAreaView>
+    </View>
   );
 }
 

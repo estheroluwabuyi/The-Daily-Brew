@@ -1,3 +1,5 @@
+import "../../global.css";
+
 import { useFonts } from "expo-font";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { ThemeProvider } from "../contexts/ThemeContext";
@@ -14,6 +16,7 @@ import {
   DMSans_600SemiBold,
   DMSans_700Bold,
 } from "@expo-google-fonts/dm-sans";
+import Navbar from "@/components/layout/Navbar";
 
 export default function RootLayout() {
   const [loaded, error] = useFonts({
@@ -30,6 +33,7 @@ export default function RootLayout() {
   return (
     <SafeAreaProvider>
       <ThemeProvider>
+        <Navbar />
         <AppStatusBar />
         <TabLayout />
       </ThemeProvider>
