@@ -18,7 +18,6 @@ export default function TabLayout() {
             height: 80,
             paddingTop: 10,
             paddingBottom: 10,
-            // paddingHorizontal: 10,
             borderTopLeftRadius: 24,
             borderTopRightRadius: 24,
             borderTopWidth: 0,

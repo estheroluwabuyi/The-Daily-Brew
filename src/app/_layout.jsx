@@ -4,7 +4,6 @@ import { useFonts } from "expo-font";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { ThemeProvider } from "../contexts/ThemeContext";
 import AppStatusBar from "../components/layout/AppStatusBar";
-import TabLayout from "../components/layout/TabLayout";
 
 import {
   PlayfairDisplay_600SemiBold,
@@ -16,7 +15,6 @@ import {
   DMSans_600SemiBold,
   DMSans_700Bold,
 } from "@expo-google-fonts/dm-sans";
-import Navbar from "@/components/layout/Navbar";
 import { Stack } from "expo-router";
 
 export default function RootLayout() {
@@ -31,15 +29,6 @@ export default function RootLayout() {
 
   if (!loaded && !error) return null;
 
-  // return (
-  //   <SafeAreaProvider>
-  //     <ThemeProvider>
-  //       <Navbar />
-  //       <AppStatusBar />
-  //       <TabLayout />
-  //     </ThemeProvider>
-  //   </SafeAreaProvider>
-  // );
   return (
     <SafeAreaProvider>
       <ThemeProvider>
