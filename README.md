@@ -1,4 +1,4 @@
-# The Daily Brew ☕
+# The Daily Brew 
 
 A coffee shop mobile application built with React Native and Expo. The project focuses on creating a clean, visually appealing mobile experience for a coffee shop.
 
