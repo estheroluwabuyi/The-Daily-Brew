@@ -2,7 +2,7 @@
 
 A coffee shop mobile application built with React Native and Expo. The project focuses on creating a clean, visually appealing mobile experience for a coffee shop.
 
-🚧 **Status: In Development**
+**Status: In Development**
 
 ## Tech Stack
 
